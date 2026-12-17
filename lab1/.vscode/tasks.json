@@ -1,0 +1,41 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "ЛР 1 — Python",
+      "type": "process",
+      "command": "python3",
+      "args": [
+        "python/procedural.py",
+        "1",
+        "-5",
+        "4"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "problemMatcher": [],
+      "presentation": {
+        "panel": "dedicated",
+        "clear": true
+      }
+    },
+    {
+      "label": "ЛР 1 — C++",
+      "type": "process",
+      "command": "/bin/zsh",
+      "args": [
+        "-c",
+        "exe=$(mktemp /tmp/pik-lab1.XXXXXX) && trap 'rm -f \"$exe\"' EXIT && clang++ -std=c++17 cpp/oop.cpp -o \"$exe\" && \"$exe\" 1 -4 0"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "problemMatcher": [],
+      "presentation": {
+        "panel": "dedicated",
+        "clear": true
+      }
+    }
+  ]
+}
