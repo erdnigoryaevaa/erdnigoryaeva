@@ -1,0 +1,151 @@
+story_id,title,domain,points,author,comments,rank,page,title_words,url
+50818064,Anneal – Formal verification for Rust programs in Lean 4,github.com,572,,170,1,1,10,https://github.com/google/anneal
+50818663,Kodak Revives Microfilm for Long-Term Records Preservation,kodak.com,316,,142,2,1,7,https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/
+50810966,Nano Banana 3,blog.google,1198,,552,3,1,3,https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/
+50780575,The 10 Levels of Shader Math,fragcoord.xyz,217,,48,4,1,6,https://fragcoord.xyz/t/tf1bv2g5
+50822944,Why are we taking AI executives seriously?,news.ycombinator.com,40,,11,5,1,7,https://news.ycombinator.com/item?id=50822944
+50823054,"Americans sour on Nvidia CEO Huang, skeptical of AI, Reuters/Ipsos poll finds",reuters.com,65,,62,6,1,12,https://www.reuters.com/world/americans-sour-nvidia-ceo-huang-skeptical-ai-reutersipsos-poll-finds-2026-12-09/
+50783705,Moon Bounce Elint: The monitoring of Soviet radars by way of the moon [pdf],cia.gov,43,,8,7,1,14,https://www.cia.gov/resources/csi/static/Moon-Bounce-Elint.pdf
+50809071,On Donald Knuth’s lecture “Claude and The Art of Computer Programming”,lesswrong.com,984,,637,8,1,11,https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end
+50814216,"The Unruh effect, without the acceleration",physics.aps.org,25,,6,9,1,6,https://physics.aps.org/articles/pdf/10.1103/Physics.19.160
+50819142,The Intel 8087 chip: logarithm algorithms,righto.com,125,,27,10,1,6,http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html
+50813672,Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad,web.eecs.umich.edu,428,,176,11,1,13,https://web.eecs.umich.edu/~paulgrub/essay.html
+50771154,Chrome switched config signing from P-256 to hybrid post-quantum MLDSA and P-256,twitter.com,198,,50,12,1,12,https://twitter.com/paulmillr/status/2129049156719427881
+50818230,Building a networking switch ASIC chip,essenceia.github.io,152,,14,13,1,6,https://essenceia.github.io/projects/expresso/
+50810899,"State of AI, 2026",openrouter.ai,545,,184,14,1,4,https://openrouter.ai/state-of-ai/2026
+50813095,Vega,nianticspatial.com,459,,111,15,1,1,https://www.nianticspatial.com/blog/vega
+50812260,I am curious about the anti-AI motivations,twitter.com,329,,788,16,1,7,https://twitter.com/ID_AA_Carmack/status/2130364067005251907
+50813949,On Czech Cubist architecture,newcriterion.com,37,,9,17,1,4,https://newcriterion.com/article/czech-please/
+50784426,Confessions of a Good Samaritan Coder,dgt.is,30,,21,18,1,6,https://www.dgt.is/blog/2026-12-06-good-samaritan-coder/
+50773150,Why did big pharmaceutical companies abandon antibiotics?,construction-physics.com,214,,216,19,1,7,https://www.construction-physics.com/p/why-did-big-pharmaceutical-companies
+50806994,Local LLM development is here?,blog.klabbet.com,439,,387,20,1,5,https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/
+50788503,Ed448 – Goldilocks and Elliptic Curve Cryptography,johndcook.com,102,,38,21,1,7,https://www.johndcook.com/blog/2026/12/06/ed448/
+50808749,Ask HN: I'm burned out,news.ycombinator.com,1016,,548,22,1,5,https://news.ycombinator.com/item?id=50808749
+50814250,Cloudflare CLI (cf) 1.0 is now generally available,developers.cloudflare.com,234,,71,23,1,8,https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/
+50818260,Daemonless.io: Over 160 native FreeBSD OCI containers,daemonless.io,88,,8,24,1,7,https://daemonless.io/
+50782476,Lapis Lazuli Found in Japan for First Time in Niigata,japan-forward.com,108,,27,25,1,10,https://japan-forward.com/lapis-lazuli-niigata-itoigawa-first-discovery/
+50804628,The New Autodidacts,yalereview.org,208,,88,26,1,3,https://yalereview.org/article/charlie-tyson-new-autodidacts
+50810573,Life has seven secrets but I can only remember one at a time,experimental-history.com,315,,110,27,1,13,https://www.experimental-history.com/p/life-has-seven-secrets-but-i-can
+50810109,Plasma physics progress towards fusion energy,fusionenergybase.com,182,,140,28,1,6,https://www.fusionenergybase.com/articles/fusion-physics-part-2-plasma-physics-progress-towards-fusion-energy-lawson-criteria
+50753473,Cracking the code: How eggshells balance being protective yet breakable,penntoday.upenn.edu,22,,5,29,1,10,https://penntoday.upenn.edu/news/how-eggshells-are-strong-but-breakable
+50800730,The War Thunder Forum Closure,forum.warthunder.com,181,,271,30,1,5,https://forum.warthunder.com/t/the-war-thunder-forum-closure/370315
+50811208,Updates to our Usage Policy and cyber safeguards for cryptanalysis,claude.com,215,,209,31,2,10,https://claude.com/changelog/cyber-safeguards-cryptanalysis
+50823045,Americans Increasingly Say They See AI Summaries in Search Results,pewresearch.org,7,,2,32,2,10,https://www.pewresearch.org/short-reads/2026/12/07/americans-increasingly-say-they-see-ai-summaries-in-search-results/
+50745221,Solving the 1B Concurrent Connections (C1B) Problem on My Laptop,kyle.cascade.family,196,,28,33,2,10,https://kyle.cascade.family/posts/solving-the-1-billion-concurrent-connections-c1b-problem-on-my-laptop/
+50810882,The EU is sneaking Chat Control through the backdoor,thomasfazi.com,995,,436,34,2,9,https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance
+50823180,Sans AI reads fine to AI. It doesn't read at all to me,xogium.me,4,,1,35,2,13,https://xogium.me/sans-ai-reads-fine-to-ai
+50807594,Security Update Regarding HashiCorp CI Systems,discuss.hashicorp.com,793,,339,36,2,6,https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844
+50818487,SQLite 3.55.0,sqlite.org,35,,3,37,2,2,https://www.sqlite.org/changes.html
+50814491,After the Lead Detonation in Iowa,science.org,362,,231,38,2,6,https://www.science.org/content/blog-post/after-lead-detonation-iowa
+50811663,Copilot Fusion,blog.github.com,214,,127,39,2,2,https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/
+50779353,Repurposing dark fiber for high-resolution surveillance of urban wildlife (2025),nature.com,110,,20,40,2,10,https://www.nature.com/articles/s43247-025-02904-y
+50811152,Frank Miller has died,hollywoodreporter.com,325,,144,41,2,4,https://www.hollywoodreporter.com/movies/movie-news/frank-miller-dead-batman-dark-knight-returns-sin-city-1236771716/
+50816582,"Amazon, Microsoft and Google now hold more IPv4 addresses than the US military",ipinfo.io,90,,43,42,2,13,https://ipinfo.io/blog/state-of-the-internet-2026
+50807506,Show HN: Gaussian Splat of a Blue Morpho Didius,superspl.at,186,,32,43,2,9,https://superspl.at/scene/5a0f9818
+50807128,QuestDB (YC S20) Is Hiring a Core Database Engineer,questdb.com,,,,44,2,9,https://questdb.com/careers/core-database-engineer/
+50803168,Finding a zero-day RCE in Zoom's custom video codec,mrbruh.com,331,,60,45,2,9,https://mrbruh.com/zoom/
+50820041,We Are All Playable Characters,asteriskmag.com,59,,46,46,2,5,https://asteriskmag.com/issues/16/we-are-all-playable-characters
+50816784,GameStop exits its entire Bitcoin position at below purchase price,coindesk.com,285,,194,47,2,10,https://www.coindesk.com/business/2026/12/08/gamestop-exits-all-of-its-bitcoin-position-at-nearly-20-below-purchase-price
+50808399,Every infra tool eventually hosts a Minecraft server,zydra.sh,77,,15,48,2,8,https://zydra.sh/articles/every-infra-tool-eventually-hosts-a-minecraft-server/
+50802204,"Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures",twitter.com,768,,738,49,2,12,https://twitter.com/__alpoge__/status/2130080183470411888
+50780499,The Impossible Dance: Proving Saari's four-body conjecture after 56 years,saariproject.web.illinois.edu,61,,7,50,2,10,https://saariproject.web.illinois.edu/
+50815013,Flock Wrapped,wrapped.flockout.org,62,,8,51,2,2,https://wrapped.flockout.org
+50805617,Tell HN: Ten years ago I asked HN for help,news.ycombinator.com,1494,,256,52,2,10,https://news.ycombinator.com/item?id=50805617
+50821992,"Parliamentary speeches likely written with AI, analysis finds",cbc.ca,8,,0,53,2,8,https://www.cbc.ca/lite/story/9.7453581
+50798828,Thank You HN: Six Years of Mathematics,news.ycombinator.com,1267,,167,54,2,7,https://news.ycombinator.com/item?id=50798828
+50805459,Jeveration: A frozen vision-language model –> 512 px image as one decision,carol-lyh.github.io,171,,27,55,2,12,https://carol-lyh.github.io/Jeveration/
+50809016,Measuring the impact of ads on Netflix,netflixtechblog.com,59,,105,56,2,7,https://netflixtechblog.com/to-catch-an-uplift-measuring-the-impact-of-ads-on-netflix-b5f3e838b56d
+50778583,Windows Subsystem for macOS,github.com,135,,75,57,2,4,https://github.com/mxhm11cr/WSM
+50821274,Crypto world turns on Cloudflare's CEO,decrypt.co,28,,2,58,2,6,https://decrypt.co/384853/cloudflare-ceo-bitcoin-quantum-warning-backlash
+50777569,Show HN: FiiO Snowsky Disc player custom firmware,github.com,54,,26,59,2,8,https://github.com/olegantonyan/discfw
+50792816,So all software is free as in money now?,matduggan.com,675,,517,60,2,9,https://matduggan.com/so-all-software-is-free-as-in-money-now/
+50797973,Ask HN: Is learning a waste of time?,news.ycombinator.com,1005,,892,61,3,8,https://news.ycombinator.com/item?id=50797973
+50810265,The Singularity,math.columbia.edu,149,,296,62,3,2,https://www.math.columbia.edu/~woit/wordpress/?p=16037
+50765947,"The Long-Haul Legend of Mudflap Girl, the Busty Goddess of the Road (2021)",melmagazine.com,51,,19,63,3,13,https://melmagazine.com/en-us/story/mudflap-girl
+50782864,Show HN: Clx 0.6 – Lua native compiler passes Lua 5.5.1 test suite,news.ycombinator.com,95,,32,64,3,13,https://news.ycombinator.com/item?id=50782864
+50800677,Unprivileged users can hijack TCP ports on Linux kernels since 4.11,openwall.com,756,,173,65,3,11,https://www.openwall.com/lists/oss-security/2026/12/07/3
+50807502,Show HN: Minimail – A Gmail client for multiple accounts and AI agents,github.com,47,,28,66,3,13,https://github.com/riseandignite/minimail
+50729107,System Settings and its last mile problem,unsung.aresluna.org,123,,69,67,3,7,https://unsung.aresluna.org/system-settings-and-its-last-mile-problem/
+50803387,Neural Deformable Optimizer: a learned iterative solver for cloth simulation,zhoujingyu.com,173,,23,68,3,10,https://zhoujingyu.com/nedo/
+50809372,Updates to R2 Pricing in 2027,developers.cloudflare.com,210,,104,69,3,6,https://developers.cloudflare.com/changelog/post/2026-12-08-r2-pricing-update/
+50778436,Trust no single read: repairing 40-year-old Apple II floppies by majority vote,norsewanderer.com,74,,33,70,3,12,https://norsewanderer.com/blog/BlogDSK7.html
+50781892,Intel confirms hyper-threading flaw across multiple CPU generations,techpowerup.com,443,,181,71,3,8,https://www.techpowerup.com/355512/intel-confirms-hyper-threading-flaw-across-multiple-cpu-generations-no-fix-planned
+50784250,The drive to 'daylight' London's buried waterways,theguardian.com,37,,4,72,3,7,https://www.theguardian.com/environment/2026/dec/06/london-buried-rivers-should-we-dig-them-up-daylight
+50821710,Curl 8.24.0 removes NTLM support and fixes 19 vulnerabilities,daniel.haxx.se,9,,0,73,3,9,https://daniel.haxx.se/blog/2026/12/09/curl-8-24-0/
+50821360,Ask HN: How would you verify a developer's skills in the age of AI?,news.ycombinator.com,6,,3,74,3,14,https://news.ycombinator.com/item?id=50821360
+50767286,Real Tracks Are Becoming Too Expensive for Racing Games,thedrive.com,158,,279,75,3,9,https://www.thedrive.com/news/real-tracks-are-becoming-too-expensive-for-racing-games
+50820868,Ask HN: What are the best resources/examples for writing well,news.ycombinator.com,64,,70,76,3,10,https://news.ycombinator.com/item?id=50820868
+50821821,Quantum attacks on ECC within the block times of most cryptocurrencies,arxiv.org,52,,53,77,3,11,https://arxiv.org/abs/2612.13694
+50792971,Android 17 running in a browser tab on Linux compiled to WebAssembly (unkernel),wasmdroid.dev,342,,71,78,3,13,https://wasmdroid.dev/
+50816521,Dial. My Favorite Coding Agent and Project by Far,dial.rootatlas.dev,16,,11,79,3,9,https://dial.rootatlas.dev/
+50809429,"Australia Post hacked, data of 5M customers accessed",nine.com.au,173,,86,80,3,8,https://www.nine.com.au/australia-news/australia-post-hack-cyber-security-incident-5-million-customers-20261208-p61kve.html
+50819398,NemesIIS: The Path to RCE in Microsoft IIS,slcyber.io,9,,2,81,3,8,https://www.slcyber.io/research/nemesiis-writeup
+50790089,Anonymous Lean proof of resolution of singularities,math.ias.edu,509,,383,82,3,7,https://www.math.ias.edu/~bhatt/resolutions/index.html
+50760154,Repair vs. Replace,kaverennedy.substack.com,25,,19,83,3,3,https://kaverennedy.substack.com/p/repair-vs-replace
+50773291,Wikipedia pageviews in R: statistics articles lost >50% of readers in 4 years,datascienceplus.com,105,,99,84,3,13,https://datascienceplus.com/wikipedia-pageviews-in-r-statistics-articles-lost-more-than-half-their-readers-in-four-years/
+50779419,The bitter lesson for agent memory,hatchery.build,708,,209,85,3,6,https://hatchery.build/blog/the-bitter-lesson-for-agent-memory
+50796259,Lawmakers Probe Data Security at ID Verification Firms,krebsonsecurity.com,214,,88,86,3,8,https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/
+50796504,"Ask HN: Is AI ""Skill"" Irrelevant?",news.ycombinator.com,494,,443,87,3,6,https://news.ycombinator.com/item?id=50796504
+50729254,"Show HN: Platen Reader, a free and OSS EPUB Reader for iOS and Mac",shahidhussain.com,50,,33,88,3,14,https://shahidhussain.com/projects/platen-reader/
+50797440,GitHub needs collective moderation primitives,blog.yossarian.net,220,,129,89,3,5,https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives
+50780079,First footage of an anglerfish sucking prey into its toothed maw,cbc.ca,131,,28,90,3,11,https://www.cbc.ca/lite/story/9.7447059
+50820622,Show HN: Qwen4-35B running at 20tps a on phone NPU with a from-scratch C engine,twitter.com,18,,0,91,4,15,https://twitter.com/redp314/status/2130027338125721705
+50797510,They are vibecoding in the field,fig.blue,689,,378,92,4,6,https://fig.blue/posts/they-are-vibecoding-in-the-field/
+50818409,Making Sense of RP2350 DMA Data Requests,linusakesson.net,12,,0,93,4,7,https://www.linusakesson.net/programming/rp2350/dreq.php
+50776154,Vagueposting is fueling encryption panic,wired.com,97,,55,94,4,5,https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/
+50779738,OpenRouter has GPT-4 and GPT-3.5 endpoints but they go to GPT-4.1 mini/4o,bsky.app,154,,76,95,4,12,https://bsky.app/profile/emollick.bsky.social/post/3n3wtotp3ps2d
+50773985,Chrome Prerendering Is Weird,tombennet.dev,128,,51,96,4,4,https://tombennet.dev/blog/chrome-prerendering-is-weird
+50779728,Show HN: Agora – The Project Explorer (2.5D/3D Civ style),news.ycombinator.com,25,,8,97,4,10,https://news.ycombinator.com/item?id=50779728
+50814585,OpenWrt: Changes to the Security Support Policy,lists.openwrt.org,26,,5,98,4,7,https://lists.openwrt.org/pipermail/openwrt-announce/2026-December/000091.html
+50803268,Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally',techcrunch.com,358,,226,99,4,10,https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/
+50790663,"FreeCAD 26.3 released, moving to three releases a year",github.com,344,,223,100,4,9,https://github.com/FreeCAD/FreeCAD/releases/tag/26.3
+50802424,Beyond the Theorem Economy,davidbessis.substack.com,120,,42,101,4,4,https://davidbessis.substack.com/p/beyond-the-theorem-economy
+50808369,Ask HN: How do I make less mistakes?,news.ycombinator.com,103,,129,102,4,8,https://news.ycombinator.com/item?id=50808369
+50762214,Dehydrated tardigrades may be able to survive a millennium on Mars,psu.edu,114,,43,103,4,11,https://www.psu.edu/news/research/story/dehydrated-water-bears-may-be-able-survive-millennium-mars
+50744488,Xbox partners CLI,github.com,198,,95,104,4,3,https://github.com/xbox/cli/blob/main/docs/README.md
+50800830,21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets,orca.security,362,,130,105,4,11,https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/
+50814242,What are OnlyFans creators really selling?,theguardian.com,75,,111,106,4,6,https://www.theguardian.com/news/2026/dec/08/what-are-onlyfans-creators-really-selling
+50802312,Let's Make a Theremin,blog.coredump.cx,96,,30,107,4,4,https://blog.coredump.cx/p/lets-make-a-theremin
+50797112,Exit Signs: A deep dive into the backhaul infrastructure of residential proxies,arxiv.org,195,,119,108,4,12,https://arxiv.org/abs/2612.07426
+50820484,AI warning from doctors as families blame ChatGPT for sons' deaths,bbc.com,11,,15,109,4,11,https://www.bbc.com/news/articles/cq33gp6jex61o
+50793983,Critical Vulnerability Chain in TeamViewer Clients,teamviewer.com,576,,160,110,4,6,https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/
+50794739,"P-256, Workhorse Elliptic Curve, Dies at 29",int08h.com,496,,176,111,4,7,https://www.int08h.com/post/p-256-obituary/
+50799160,Show HN: I found a dead Microsoft URL on a $3 shirt and registered it,defyallchallenges.com,534,,106,112,4,15,https://defyallchallenges.com/
+50792109,What AI math is like: a look into the sub-n-log-n multiplication algorithm,vitalik.eth.limo,263,,106,113,4,12,https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html
+50813038,Why I worry about superhuman AI persuasion,newsletter.forethought.org,59,,82,114,4,7,https://newsletter.forethought.org/p/why-i-worry-about-superhuman-ai-persuasion
+50775173,"Ladies of the Kasbah, the Story of Ireland's Most Infamous Brothel",garethstack.wordpress.com,83,,24,115,4,11,https://garethstack.wordpress.com/2026/12/05/ladies-of-the-kasbah-the-story-of-irelands-most-infamous-brothel-and-the-women-who-worked-there/
+50799662,Cohere Transcribe 2: Open-Weight Speech Recognition,cohere.com,441,,127,116,4,6,https://cohere.com/blog/transcribe-2
+50784883,Making open-source models reliable research assistants for mathematicians,hy.tencent.ai,977,,349,117,4,8,https://hy.tencent.ai/research/hymath?langVersion=en
+50783437,A Better UTF-8 Automaton,orlp.net,112,,25,118,4,4,https://orlp.net/blog/utf8-dfa/
+50783076,Nokia Composer in 512 Bytes,zserge.com,96,,30,119,4,5,https://zserge.com/posts/nokia/
+50810537,Kite Gas/Fuel Ship,oceanergy.com,31,,27,120,4,3,https://www.oceanergy.com/kite-gas-fuel-ship/
+50797321,Small acts of kindness matter more than you think (2023),vox.com,450,,265,121,5,10,https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap
+50724117,"When your kids cut snowflakes this December, teach them prime factorization",moultano.wordpress.com,181,,85,122,5,11,https://moultano.wordpress.com/2026/05/01/cutting-snowflakes-and-prime-factorization/
+50809692,Anthropic makes first payment in record £1.1B settlement,independent.co.uk,155,,104,123,5,8,https://www.independent.co.uk/bulletin/news/harry-potter-bloomsbury-anthropic-lawsuit-b3098686.html
+50795410,Ask HN: Were you notified by DoorDash about its 274M-account data breach?,news.ycombinator.com,587,,170,124,5,12,https://news.ycombinator.com/item?id=50795410
+50795676,Materia-UI: A Final Fantasy VII UI component library,materia-ui.com,772,,162,125,5,8,https://www.materia-ui.com/
+50794140,The smooth 4D Poincaré conjecture is false,kim-em.github.io,156,,125,126,5,7,https://kim-em.github.io/blog/2026-12-5-the-smooth-4d-poincar-conjecture-is-apparently-false/
+50762611,"If you use Tokio, you should override the default allocator",dial9-rs.github.io,149,,109,127,5,10,https://dial9-rs.github.io/blog/allocator-contention-in-a-tokio-service/
+50793627,"No Internet, No Problem: LoRa for an Off-Grid Alpine Hut",jakobmaier.at,602,,199,128,5,10,https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/
+50812735,"A.I. may threaten vital tool for digital security, NSA fears",nytimes.com,56,,77,129,5,10,https://www.nytimes.com/2026/12/07/us/politics/nsa-encryption-ai.html?unlocked_article_code=1.WFE.sg8U.T6zQNXsoLHwJ
+50818794,New Internet Protocols Should Come with a Formal Model,peterkrantz.com,3,,0,130,5,9,https://www.peterkrantz.com/2026/internet-protocols-formal-verification/
+50798894,Show HN: A map of where your savings would last a lifetime,wheretoretire.app,125,,98,131,5,12,https://wheretoretire.app
+50795092,The Flattening of Culture Enters the A.I. Era,newyorker.com,172,,147,132,5,8,https://www.newyorker.com/culture/infinite-scroll/the-flattening-of-culture-enters-the-ai-era
+50761432,Formally verifying Erlang/Elixir programs with embedded Lean proofs,dashbit.co,199,,42,133,5,8,https://dashbit.co/blog/formally-verifying-erlang-elixir-programs-with-lean
+50760568,Visited Links Are Purple,dbushell.com,207,,117,134,5,4,https://dbushell.com/2026/11/16/visited-links/
+50814717,"With the death of ECC, we lost the beauty and UX of cryptography",pqc.wtf,14,,6,135,5,13,https://pqc.wtf/sizes
+50816693,"Show HN: Hemmingway Cloud – 1,500 tok/s Qwen4 35B API and open-source TTFT bench",cloud.hemmingway.io,14,,1,136,5,14,https://cloud.hemmingway.io/
+50809711,"vLLM Sleep Now Gives the Trainer the Whole GPU, Leaving Just 3 MiB",vllm.ai,17,,0,137,5,13,https://vllm.ai/blog/2026-12-07-sleep-whole-gpu
+50817568,"1175 traffic violations in NYC, and still driving",howsmydrivingny.nyc,9,,2,138,5,8,https://howsmydrivingny.nyc/6ijjn0g9
+50809593,90 Days to Black Friday: Rewriting Shopify's Storefront Renderer in Rust,shopify.engineering,40,,4,139,5,11,https://shopify.engineering/rust
+50776954,From a 2000 Motorola T900 pager to an ESP32 Meshtastic node,est900.com,78,,8,140,5,11,https://est900.com/writeup
+50757517,Intellectual Debt After Generative AI,noemamag.com,742,,499,141,5,5,https://www.noemamag.com/intellectual-debt-after-generative-ai/
+50783703,LLM UI smells and how to avoid them,gist.github.com,1143,,365,142,5,8,https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb
+50744173,Chess Openings,chess-visualization.joshuadam.com,198,,115,143,5,2,https://chess-visualization.joshuadam.com/
+50780292,NSF – Accelerated Bachelor's to PhD (AccelPhD),nsf.gov,93,,129,144,5,7,https://www.nsf.gov/funding/opportunities/accelphd-accelerated-bachelors-phd
+50807868,Ask HN: What is your personal infosec setup?,news.ycombinator.com,56,,34,145,5,8,https://news.ycombinator.com/item?id=50807868
+50802361,"The life and times of ""Colorless green ideas sleep furiously"" (2010)",thereader.mitpress.mit.edu,53,,37,146,5,11,https://thereader.mitpress.mit.edu/the-life-and-times-of-colorless-green-ideas-sleep-furiously/
+50790598,I spent $715 trying to claim the Pangram bounty using the LessWrong corpus,lesswrong.com,245,,208,147,5,13,https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the
+50794287,Tesla and SpaceX end talks over merger,ft.com,371,,618,148,5,7,https://www.ft.com/content/28e30186-b30d-43b6-bb07-c03611ba39b2
+50805448,"Asked coding agents to record the problems while working, they recorded nothing",deepsense.ai,50,,22,149,5,12,https://deepsense.ai/blog/harness-engineering-for-coding-agents-9-patterns-for-more-reliable-ai-assisted-development/
+50818284,Did Google Break Their Hardware Security Keys?,aphyr.com,11,,2,150,5,7,https://aphyr.com/posts/433-did-google-break-their-hardware-security-keys
